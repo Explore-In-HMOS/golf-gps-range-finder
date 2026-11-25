@@ -2,7 +2,7 @@
 
 # GolfGPSRangeFinder
 
-GolfGPSRangeFinder is a **HarmonyOS Next** wearable app that helps golfers locate nearby clubs, view course details, and start a round with distance and hole tracking. Built with **ArkTS** and **ComponentV2**, the app uses **Location Kit** and modular MVVM architecture for clean, reactive UI and real-time GPS data.
+GolfGPSRangeFinder is a **HarmonyOS** wearable app that helps golfers locate nearby clubs, view course details, and start a round with distance and hole tracking. Built with **ArkTS** and **ComponentV2**, the app uses **Location Kit** and modular MVVM architecture for clean, reactive UI and real-time GPS data.
 
 # Preview
 
